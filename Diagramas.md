@@ -1,2 +1,2 @@
 
-<img width="767" height="764" alt="DiagramaClase drawio" src="https://github.com/user-attachments/assets/0dc68be0-63aa-43e1-836c-3168e4c4ea35" />
+<img width="768" height="764" alt="DiagramaClase" src="https://github.com/user-attachments/assets/a2e9d77e-ced3-401c-89cc-68c8b4ca14d6" />
